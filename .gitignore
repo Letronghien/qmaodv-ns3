@@ -1,0 +1,42 @@
+# NS-3 build artifacts
+build/
+cmake-cache/
+*.o
+*.so
+*.a
+ns3.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local results (don't commit; regenerable)
+results-*/
+figures-reproduced/
+figures-stress/
+figures-paper/
+*.tar.gz
+
+# Backup files
+*.bak
+*.bak-*
+*.before-*
+
+# Temporary
+/tmp/
+*.tmp
